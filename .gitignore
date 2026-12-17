@@ -1,0 +1,9 @@
+# Credenciais locais (nunca versionar)
+**/secrets.h
+secrets.h
+
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
